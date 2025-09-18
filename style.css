@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Space Grotesk", sans-serif;
+    transition: all ease-in-out 0.5s;
+}
+
+
+#container {
+    padding: 20px 60px;
+    min-height: 100vh;
+    background-color: #222831;
+    color: white;
+}
+
+
+.result-container{
+    margin: 30px 10px;
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+
+    span{
+        font-size: 20px;
+        font-family: 600;
+    }
+}
+
+
+
+.dice-section {
+    border: 1px solid rgb(104, 104, 104);
+    padding: 10px;
+    border-radius: 5px;
+    margin: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around
+}
+
+.dice {
+    background-color: #EEEEEE;
+    padding: 5px;
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 75px;
+    color: #222831;
+}
+
+
+.card {
+    border: 1px solid rgb(104, 104, 104);
+    padding: 10px;
+    border-radius: 5px;
+    margin: 20px 0px;
+}
+
+.result {
+    text-align: center;
+}
+
+
+li{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+
+    p{
+        font-size: 20px;
+        font-weight: 600;
+        color: #EEEEEE;
+    }
+}
+
+button {
+    background-color: #0F828C;
+    color: #EEEEEE;
+    padding: 8px 15px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #05909d;
+}
+
+h2 {
+    margin: 20px;
+    text-align: center;
+}
+
+.result{
+    border: 1px solid #EEEEEE;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 50px;
+}
+ul{
+    list-style-type: none;
+}
